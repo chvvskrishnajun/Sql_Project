@@ -1,21 +1,20 @@
 Banking Management System
 =========================
 
-*Project Overview:
+Project Overview:
 -----------------
 The Banking Management System is a college-level SQL project built using **MySQL 8.0 or later**. It stores and retrieves information about bank branches, customers, employees, accounts, transactions, and transfers.
 
 *Note: This is an educational demo using fictional records. Do not use it with real customer or financial data.
 ------
-
-*Objectives:
+Objectives:
 -----------
 - Organize banking information in relational tables.
 - Connect customers and accounts with their respective branches.
 - Store account transactions and transfer history.
 - Run SQL queries to retrieve account details, balances, transaction records, and summary reports.
 
-* Technologies Used:
+Technologies Used:
 --------------------
 - Database: MySQL 8.0+
 - Language: SQL
@@ -28,10 +27,10 @@ The Banking Management System is a college-level SQL project built using **MySQL
 4. The script creates and selects the `banking_management` database, creates the tables, and inserts fictional demo records.
 5. Run the example `SELECT` queries at the end of the script to view sample reports.
 
-*Important: The script begins with `DROP DATABASE IF EXISTS banking_management;`. Running it again deletes and recreates that database, including 
+Important: The script begins with `DROP DATABASE IF EXISTS banking_management;`. Running it again deletes and recreates that database, including 
 ------------its existing data. Back up any important data before execution.
 
-*Database Tables:
+Database Tables:
 ----------------
 | Table | Purpose |
 |---|---|
@@ -50,7 +49,7 @@ The Banking Management System is a college-level SQL project built using **MySQL
 - One account can have many transaction records.
 - A transfer links a source account and a destination account.
 
-*SQL Features Demonstrated:
+SQL Features Demonstrated:
 ---------------------------
 - `CREATE DATABASE` and `CREATE TABLE`
 - Primary keys, foreign keys, unique constraints, and check constraints
@@ -63,7 +62,7 @@ The Banking Management System is a college-level SQL project built using **MySQL
 - `UNION ALL`
 - Indexes on transaction time and account ID
 
-*Example Reports Included:
+Example Reports Included:
 --------------------------
 The SQL script includes queries to:
 1. List accounts with customer and branch details.
@@ -76,7 +75,7 @@ The SQL script includes queries to:
 8. Search for customers whose names contain `Rao`.
 9. Count records in each project table using `UNION ALL`.
 
-* Limitations:
+ Limitations:
 --------------
 - This is a demonstration database, not a production banking application.
 - The sample data is fictional.
@@ -95,7 +94,7 @@ Future Enhancements – Banking Management System:
    ---------------
 5. ATM Management: Add ATM withdrawals, cash deposits, and ATM transaction tracking.
    ---------------
-*Conclusion: 
+Conclusion: 
  -----------
 These enhancements can make the Banking Management System more secure, reliable, and user-friendly. In the future, the system can be developed into a complete online banking application with advanced features.
 
